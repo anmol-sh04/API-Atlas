@@ -15,7 +15,8 @@ export const apis = [
       "schema": "No response body",
       "body": null,
       "note": "The controller returns 204 No Content. Authentication cookies may be cleared in response headers."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -42,7 +43,8 @@ export const apis = [
         "message": "<string>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -69,7 +71,8 @@ export const apis = [
         "message": "<string>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -97,7 +100,8 @@ export const apis = [
         ]
       },
       "note": "The access and refresh tokens are sent as HttpOnly Set-Cookie headers; they are not included in the JSON body."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -117,7 +121,8 @@ export const apis = [
         "message": "<string>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -137,7 +142,8 @@ export const apis = [
         "message": "<string>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -157,7 +163,8 @@ export const apis = [
         "message": "<string>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -177,7 +184,8 @@ export const apis = [
         "message": "<string>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -205,7 +213,8 @@ export const apis = [
         ]
       },
       "note": "The access and refresh tokens are sent as HttpOnly Set-Cookie headers; they are not included in the JSON body."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -233,7 +242,8 @@ export const apis = [
         ]
       },
       "note": "The access and refresh tokens are sent as HttpOnly Set-Cookie headers; they are not included in the JSON body."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -261,7 +271,8 @@ export const apis = [
         ]
       },
       "note": "The access and refresh tokens are sent as HttpOnly Set-Cookie headers; they are not included in the JSON body."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -289,7 +300,8 @@ export const apis = [
         ]
       },
       "note": "The access and refresh tokens are sent as HttpOnly Set-Cookie headers; they are not included in the JSON body."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -307,7 +319,8 @@ export const apis = [
       "schema": "No response body",
       "body": null,
       "note": "The controller returns 204 No Content. Authentication cookies may be cleared in response headers."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -325,7 +338,8 @@ export const apis = [
       "schema": "No response body",
       "body": null,
       "note": "The controller returns 204 No Content. Authentication cookies may be cleared in response headers."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -353,7 +367,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -371,7 +386,8 @@ export const apis = [
       "schema": "No response body",
       "body": null,
       "note": "The controller returns 204 No Content. Authentication cookies may be cleared in response headers."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Authentication",
@@ -399,7 +415,8 @@ export const apis = [
         ]
       },
       "note": "The access and refresh tokens are sent as HttpOnly Set-Cookie headers; they are not included in the JSON body."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/auth/AuthController.java"
   },
   {
     "service": "Roadmap DAG",
@@ -437,7 +454,8 @@ export const apis = [
         ]
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/dag/RoadmapController.java"
   },
   {
     "service": "Roadmap DAG",
@@ -464,7 +482,8 @@ export const apis = [
         "resources": []
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/dag/RoadmapController.java"
   },
   {
     "service": "Skill Graph",
@@ -504,7 +523,8 @@ export const apis = [
         ]
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/dag/SkillGraphController.java"
   },
   {
     "service": "Skill Graph",
@@ -544,7 +564,8 @@ export const apis = [
         ]
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/dag/SkillGraphController.java"
   },
   {
     "service": "Roadmap",
@@ -586,7 +607,8 @@ export const apis = [
         ]
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RoadmapPageController.java"
   },
   {
     "service": "Roadmap",
@@ -644,7 +666,8 @@ export const apis = [
         ]
       },
       "note": "Nested fields follow MentorRoadmapCategoryDTO, MentorRoadmapSkillDTO, MentorRoadmapPrerequisiteDTO and TopicResourceResponseDTO."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RoadmapPageController.java"
   },
   {
     "service": "Roadmap",
@@ -669,7 +692,8 @@ export const apis = [
         }
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RoadmapPageController.java"
   },
   {
     "service": "Roadmap",
@@ -694,7 +718,8 @@ export const apis = [
         }
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RoadmapPageController.java"
   },
   {
     "service": "Roadmap",
@@ -717,7 +742,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RoadmapPageController.java"
   },
   {
     "service": "Roadmap",
@@ -743,7 +769,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RoadmapPageController.java"
   },
   {
     "service": "Revision Roadmaps",
@@ -770,7 +797,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RevisionRoadmapsController.java"
   },
   {
     "service": "Revision Roadmaps",
@@ -797,7 +825,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RevisionRoadmapsController.java"
   },
   {
     "service": "Revision Roadmaps",
@@ -815,7 +844,8 @@ export const apis = [
       "schema": "JSON string returned by RevisionRoadmapsService",
       "body": "<string>",
       "note": "The controller returns ResponseEntity<String>; the exact serialized JSON is produced by the service and is not expanded here."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RevisionRoadmapsController.java"
   },
   {
     "service": "Revision Roadmaps",
@@ -833,7 +863,8 @@ export const apis = [
       "schema": "JSON string returned by RevisionRoadmapsService",
       "body": "<string>",
       "note": "The controller returns ResponseEntity<String>; the exact serialized JSON is produced by the service and is not expanded here."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/roadmap/RevisionRoadmapsController.java"
   },
   {
     "service": "Mentor",
@@ -857,7 +888,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorController.java"
   },
   {
     "service": "Mentor",
@@ -893,7 +925,8 @@ export const apis = [
         "message": "<string>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorController.java"
   },
   {
     "service": "Mentor",
@@ -918,7 +951,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorController.java"
   },
   {
     "service": "Mentor",
@@ -943,7 +977,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorController.java"
   },
   {
     "service": "Mentor",
@@ -968,7 +1003,8 @@ export const apis = [
         "linkedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorController.java"
   },
   {
     "service": "Mentor",
@@ -998,7 +1034,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorController.java"
   },
   {
     "service": "Mentor",
@@ -1023,7 +1060,8 @@ export const apis = [
         "studentsNotAttemptedIrt": 0
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorController.java"
   },
   {
     "service": "Mentor Monitoring",
@@ -1055,7 +1093,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorMonitoringController.java"
   },
   {
     "service": "Mentor Monitoring",
@@ -1107,7 +1146,8 @@ export const apis = [
         "irtAttempts": []
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorMonitoringController.java"
   },
   {
     "service": "Mentor Tracks",
@@ -1137,7 +1177,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorTrackController.java"
   },
   {
     "service": "Mentor Tracks",
@@ -1168,7 +1209,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorTrackController.java"
   },
   {
     "service": "Mentor Tracks",
@@ -1196,7 +1238,8 @@ export const apis = [
         "lastValidatedAt": null
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorTrackController.java"
   },
   {
     "service": "Mentor Tracks",
@@ -1225,7 +1268,8 @@ export const apis = [
         "active": true
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorTrackController.java"
   },
   {
     "service": "Mentor Tracks",
@@ -1254,7 +1298,8 @@ export const apis = [
         "active": true
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorTrackController.java"
   },
   {
     "service": "Mentor Tracks",
@@ -1280,7 +1325,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorTrackController.java"
   },
   {
     "service": "Mentor Tracks",
@@ -1298,7 +1344,8 @@ export const apis = [
       "schema": "No response body",
       "body": null,
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorTrackController.java"
   },
   {
     "service": "Mentor Tracks",
@@ -1322,7 +1369,8 @@ export const apis = [
         "validatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorTrackController.java"
   },
   {
     "service": "Mentor Content",
@@ -1352,7 +1400,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorContentController.java"
   },
   {
     "service": "Mentor Content",
@@ -1380,7 +1429,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorContentController.java"
   },
   {
     "service": "Mentor Content",
@@ -1410,7 +1460,8 @@ export const apis = [
         "completedAt": null
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorContentController.java"
   },
   {
     "service": "Mentor Content",
@@ -1441,7 +1492,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorContentController.java"
   },
   {
     "service": "Mentor Content",
@@ -1470,7 +1522,8 @@ export const apis = [
         "createdAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorContentController.java"
   },
   {
     "service": "Mentor AI",
@@ -1500,7 +1553,8 @@ export const apis = [
         "completedAt": null
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorAiController.java"
   },
   {
     "service": "Mentor AI",
@@ -1530,7 +1584,8 @@ export const apis = [
         "completedAt": null
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorAiController.java"
   },
   {
     "service": "Mentor AI",
@@ -1560,7 +1615,8 @@ export const apis = [
         "completedAt": null
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorAiController.java"
   },
   {
     "service": "Mentor AI",
@@ -1584,7 +1640,8 @@ export const apis = [
         "skills": []
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorAiController.java"
   },
   {
     "service": "Mentor AI",
@@ -1602,7 +1659,8 @@ export const apis = [
       "schema": "No response body",
       "body": null,
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/MentorAiController.java"
   },
   {
     "service": "Student Tracks",
@@ -1639,7 +1697,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/StudentTrackController.java"
   },
   {
     "service": "Student Tracks",
@@ -1665,7 +1724,8 @@ export const apis = [
         "enrolledAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/mentor/StudentTrackController.java"
   },
   {
     "service": "Major Projects",
@@ -1696,7 +1756,8 @@ export const apis = [
         }
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/majorproject/MajorProjectQuestionController.java"
   },
   {
     "service": "GitHub Repository",
@@ -1725,7 +1786,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubRepositoryController.java"
   },
   {
     "service": "GitHub Repository",
@@ -1754,7 +1816,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubRepositoryController.java"
   },
   {
     "service": "GitHub Repository",
@@ -1785,7 +1848,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubRepositoryController.java"
   },
   {
     "service": "GitHub Repository",
@@ -1814,7 +1878,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubRepositoryController.java"
   },
   {
     "service": "GitHub Repository",
@@ -1834,7 +1899,8 @@ export const apis = [
         "message": "<string>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubRepositoryController.java"
   },
   {
     "service": "GitHub Verification",
@@ -1874,7 +1940,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubVerificationController.java"
   },
   {
     "service": "GitHub Verification",
@@ -1914,7 +1981,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubVerificationController.java"
   },
   {
     "service": "GitHub Verification",
@@ -1954,7 +2022,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubVerificationController.java"
   },
   {
     "service": "GitHub Verification",
@@ -1994,7 +2063,8 @@ export const apis = [
         "updatedAt": "<ISO-8601 timestamp>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubVerificationController.java"
   },
   {
     "service": "GitHub Verification",
@@ -2036,7 +2106,8 @@ export const apis = [
         }
       ],
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/github/GitHubVerificationController.java"
   },
   {
     "service": "Milestones",
@@ -2063,7 +2134,8 @@ export const apis = [
         "status": "<string>"
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/milestone/MilestoneController.java"
   },
   {
     "service": "Milestones",
@@ -2097,7 +2169,8 @@ export const apis = [
         ]
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/milestone/MilestoneController.java"
   },
   {
     "service": "Milestones",
@@ -2120,7 +2193,8 @@ export const apis = [
         "saved": true
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/milestone/MilestoneController.java"
   },
   {
     "service": "Milestones",
@@ -2146,7 +2220,8 @@ export const apis = [
         "passed": false
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/milestone/MilestoneController.java"
   },
   {
     "service": "Skill Questions",
@@ -2172,7 +2247,8 @@ export const apis = [
         }
       ],
       "note": "Exact map keys are taken from SkillQuestionService."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/skillUnlockQs/SkillQuestionController.java"
   },
   {
     "service": "Skill Questions",
@@ -2194,7 +2270,8 @@ export const apis = [
         "status": "<string>"
       },
       "note": "Exact map keys are taken from SkillQuestionService."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/skillUnlockQs/SkillQuestionController.java"
   },
   {
     "service": "Code Verification",
@@ -2214,7 +2291,8 @@ export const apis = [
         "message": "Code verification service is not implemented yet"
       },
       "note": "The backend controller is currently a stub and explicitly returns HTTP 501 Not Implemented."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/CodeVerification/CodeVerificationController.java"
   },
   {
     "service": "IRT Assessment",
@@ -2252,7 +2330,8 @@ export const apis = [
         }
       },
       "note": "Nested skill and question properties are taken from AssessmentSkillDTO and AssessmentQuestionDTO. The question DTO deliberately omits the correct answer and explanation."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/IrtAssessment/AssessmentController.java"
   },
   {
     "service": "IRT Assessment",
@@ -2295,7 +2374,8 @@ export const apis = [
         }
       },
       "note": "Nested skill and question properties are taken from AssessmentSkillDTO and AssessmentQuestionDTO. The question DTO deliberately omits the correct answer and explanation."
-    }
+    },
+    "sourcePath": "gateway/src/main/java/com/aiupskillingplatform/controllers/IrtAssessment/AssessmentController.java"
   },
   {
     "service": "AI Service · Mentor Content",
