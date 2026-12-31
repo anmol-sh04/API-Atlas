@@ -51,5 +51,6 @@ export const apis = rawApis.map((api) => {
   let mapping = frontendByService[api.service] || { area: 'Frontend consumer not located', component: 'Not verified', file: 'Not verified', note: 'No matching frontend call site found in inspected source' };
   if (api.path === '/api/roadmap/questions') mapping = { area: 'Coding Workspace', component: 'CodingWorkspace', file: 'frontend/src/components/coding/CodingWorkspace.jsx', note: 'Fetches coding questions for the selected track' };
   if (api.path === '/api/roadmap/tracks/{trackId}') mapping = { area: 'Skill Graph / Track Roadmap', component: 'Track roadmap flow', file: 'frontend/src/components/skillgraph/', note: 'Dynamic track roadmap call site should be confirmed' };
-  return { ...api, ...mapping };
+  const status = api.service === 'Mentor Content' || api.path === '/api/roadmap/tracks/{trackId}' ? 'Review' : 'Mapped';
+  return { ...api, ...mapping, status };
 });
