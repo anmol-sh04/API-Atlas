@@ -1,4 +1,4 @@
-export const apis = [
+const rawApis = [
 {service:'Authentication',method:'POST',path:'/api/auth/register',controller:'AuthController',auth:'Public',summary:'Register a learner account.',body:{email:'learner@example.com',password:'StrongPassword123!',fullName:'Alex Morgan'},response:{message:'Verification code sent'}},
 {service:'Authentication',method:'POST',path:'/api/auth/login',controller:'AuthController',auth:'Public',summary:'Authenticate and set access/refresh cookies.',body:{email:'learner@example.com',password:'StrongPassword123!'},response:{id:'uuid',email:'learner@example.com',fullName:'Alex Morgan',role:'USER'}},
 {service:'Authentication',method:'GET',path:'/api/auth/me',controller:'AuthController',auth:'Required',summary:'Get the current authenticated user.',response:{id:'uuid',email:'learner@example.com',role:'USER'}},
@@ -36,3 +36,20 @@ export const apis = [
 {service:'GitHub Verification',method:'GET',path:'/api/github/verify/sessions/{sessionId}/status',controller:'GitHubVerificationController',auth:'Required',summary:'Get verification session status.',params:{sessionId:'string (path)'},response:{sessionId:'id',status:'COMPLETED'}},
 {service:'GitHub Verification',method:'GET',path:'/api/github/verify/sessions',controller:'GitHubVerificationController',auth:'Required',summary:'List the current user verification sessions.',response:[]}
 ];
+
+const frontendByService = {
+  'Authentication': { area: 'Login / Signup / Account', component: 'Login, Signup, AppLayout', file: 'frontend/src/components/auth/ + frontend/src/components/layout/AppLayout.jsx', note: 'Authentication screens and shared session handling' },
+  'Roadmap': { area: 'Roadmap / Coding Workspace', component: 'Roadmap, CodingWorkspace', file: 'frontend/src/components/roadmap/roadmap.jsx + useRoadmapData.js', note: 'Roadmap data, progress and coding question flows' },
+  'Revision Roadmaps': { area: 'Roadmap · AI Revision Plan', component: 'Roadmap / RevisionPanel', file: 'frontend/src/components/roadmap/useRoadmapData.js + roadmap.jsx', note: 'Revision plans are displayed inside the Roadmap experience' },
+  'Mentor': { area: 'Mentor Dashboard', component: 'MentorSkillManagement', file: 'frontend/src/components/mentor/MentorSkillManagement.jsx', note: 'Track and skill management actions' },
+  'Mentor Content': { area: 'Mentor Dashboard · Skill Content', component: 'Mentor content management', file: 'frontend/src/components/mentor/', note: 'Mentor-side resources and assessment authoring' },
+  'Major Projects': { area: 'Major Project', component: 'MajorProject', file: 'frontend/src/components/majorproject/MajorProject.jsx', note: 'Loads a random project question' },
+  'GitHub Verification': { area: 'GitHub Assessment / Coding Verify', component: 'GitHubAssessment, CodeVerification', file: 'frontend/src/components/github/GithubAssessment.jsx + components/coding/CodeVerification.jsx', note: 'Starts verification, submits answers and polls status' }
+};
+
+export const apis = rawApis.map((api) => {
+  let mapping = frontendByService[api.service] || { area: 'Frontend consumer not located', component: 'Not verified', file: 'Not verified', note: 'No matching frontend call site found in inspected source' };
+  if (api.path === '/api/roadmap/questions') mapping = { area: 'Coding Workspace', component: 'CodingWorkspace', file: 'frontend/src/components/coding/CodingWorkspace.jsx', note: 'Fetches coding questions for the selected track' };
+  if (api.path === '/api/roadmap/tracks/{trackId}') mapping = { area: 'Skill Graph / Track Roadmap', component: 'Track roadmap flow', file: 'frontend/src/components/skillgraph/', note: 'Dynamic track roadmap call site should be confirmed' };
+  return { ...api, ...mapping };
+});
