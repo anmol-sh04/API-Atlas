@@ -752,11 +752,17 @@ export default function App() {
                 <div className="detail-footer">
                   <a
                     className="source-link"
-                    href={`${REPO_URL}/search?q=${encodeURIComponent(active.controller)}`}
+                    href={
+                      active.sourcePath
+                        ? `${REPO_URL}/blob/main/${active.sourcePath}`
+                        : `${REPO_URL}/search?q=${encodeURIComponent(active.controller)}`
+                    }
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Find controller in source repository
+                    {active.sourcePath
+                      ? 'Open controller file in source repository'
+                      : 'Find controller in source repository'}
                     <ExternalLink size={13} />
                   </a>
                   <span className="frontend-owner-chip">
