@@ -610,10 +610,40 @@ export const apis = [
         "mentorId": "<uuid>",
         "status": "<string>",
         "categories": [
-          {}
+          {
+            "categoryId": "<uuid>",
+            "categoryName": "<string>",
+            "categorySlug": "<string>",
+            "sortOrder": 1,
+            "skills": [
+              {
+                "skillId": "<uuid>",
+                "name": "<string>",
+                "slug": "<string>",
+                "description": "<string>",
+                "difficultyLevel": "<string>",
+                "sortOrder": 1,
+                "prerequisites": [
+                  {
+                    "skillId": "<uuid>",
+                    "name": "<string>",
+                    "slug": "<string>"
+                  }
+                ],
+                "resources": [
+                  {
+                    "title": "<string>",
+                    "url": "<string>"
+                  }
+                ],
+                "status": "<string>",
+                "masteryScore": 0
+              }
+            ]
+          }
         ]
       },
-      "note": "Nested category/skill fields are defined by MentorRoadmapCategoryDTO and related DTOs."
+      "note": "Nested fields follow MentorRoadmapCategoryDTO, MentorRoadmapSkillDTO, MentorRoadmapPrerequisiteDTO and TopicResourceResponseDTO."
     }
   },
   {
@@ -2134,12 +2164,14 @@ export const apis = [
       "schema": "List<Map<String,Object>>",
       "body": [
         {
-          "questionId": "<string>",
+          "id": "<string>",
           "questionText": "<string>",
-          "options": []
+          "options": {},
+          "correctAnswer": "<string>",
+          "difficulty": "<string>"
         }
       ],
-      "note": "The controller returns maps; keys depend on the question data assembled by SkillQuestionService."
+      "note": "Exact map keys are taken from SkillQuestionService."
     }
   },
   {
@@ -2156,8 +2188,12 @@ export const apis = [
       "statusCode": 200,
       "contentType": "application/json",
       "schema": "Map<String,Object>",
-      "body": {},
-      "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
+      "body": {
+        "skillId": "<string>",
+        "slug": "<string>",
+        "status": "<string>"
+      },
+      "note": "Exact map keys are taken from SkillQuestionService."
     }
   },
   {
@@ -2171,11 +2207,13 @@ export const apis = [
     "component": "Submitted code verification",
     "file": "frontend/src/components/coding/CodeVerification.jsx",
     "response": {
-      "statusCode": 200,
+      "statusCode": 501,
       "contentType": "application/json",
-      "schema": "Code verification service response",
-      "body": "<Response DTO not resolved from controller source>",
-      "note": "The controller's concrete response type was not resolved in the source files inspected; this is intentionally not presented as a verified JSON shape."
+      "schema": "Map<String,String>",
+      "body": {
+        "message": "Code verification service is not implemented yet"
+      },
+      "note": "The backend controller is currently a stub and explicitly returns HTTP 501 Not Implemented."
     }
   },
   {
@@ -2197,10 +2235,23 @@ export const apis = [
         "questionNumber": 1,
         "totalQuestions": 0,
         "completed": false,
-        "skill": {},
-        "question": {}
+        "skill": {
+          "id": "<uuid>",
+          "name": "<string>",
+          "slug": "<string>",
+          "categoryName": "<string>",
+          "categoryId": "<uuid>",
+          "status": "<string>"
+        },
+        "question": {
+          "id": "<uuid>",
+          "text": "<string>",
+          "type": "<string>",
+          "options": {},
+          "difficulty": "<string>"
+        }
       },
-      "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
+      "note": "Nested skill and question properties are taken from AssessmentSkillDTO and AssessmentQuestionDTO. The question DTO deliberately omits the correct answer and explanation."
     }
   },
   {
@@ -2226,11 +2277,24 @@ export const apis = [
           "questionNumber": 1,
           "totalQuestions": 0,
           "completed": false,
-          "skill": {},
-          "question": {}
+          "skill": {
+            "id": "<uuid>",
+            "name": "<string>",
+            "slug": "<string>",
+            "categoryName": "<string>",
+            "categoryId": "<uuid>",
+            "status": "<string>"
+          },
+          "question": {
+            "id": "<uuid>",
+            "text": "<string>",
+            "type": "<string>",
+            "options": {},
+            "difficulty": "<string>"
+          }
         }
       },
-      "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
+      "note": "Nested skill and question properties are taken from AssessmentSkillDTO and AssessmentQuestionDTO. The question DTO deliberately omits the correct answer and explanation."
     }
   },
   {
