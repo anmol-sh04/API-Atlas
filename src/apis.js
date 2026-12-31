@@ -958,5 +958,115 @@ export const apis = [
     "component": "Adaptive skill assessment flow",
     "file": "frontend/src/components/assessment/Assessment.jsx",
     "response": {}
+  },
+  {
+    "service": "AI Service · Mentor Content",
+    "method": "POST",
+    "path": "/api/roadmaps/mentor/skills",
+    "controller": "mentor-content/routes.js",
+    "auth": "Internal service auth",
+    "summary": "Generate mentor track skill suggestions asynchronously through the AI service.",
+    "area": "Mentor Dashboard / AI Track Builder",
+    "component": "AI skill generation worker",
+    "file": "services/ai-service/src/features/mentor-content/"
+  },
+  {
+    "service": "AI Service · Mentor Content",
+    "method": "POST",
+    "path": "/api/roadmaps/mentor/assessments",
+    "controller": "mentor-content/routes.js",
+    "auth": "Internal service auth",
+    "summary": "Generate assessment questions for mentor content.",
+    "area": "Mentor Dashboard / Skill Assessments",
+    "component": "AI assessment generation worker",
+    "file": "services/ai-service/src/features/mentor-content/"
+  },
+  {
+    "service": "AI Service · Revision Adaptation",
+    "method": "POST",
+    "path": "/api/roadmaps/milestone-failed",
+    "controller": "revision-adaptation/routes.js",
+    "auth": "Internal service auth",
+    "summary": "Generate a revision adaptation after a failed milestone.",
+    "area": "Roadmap / AI Revision Plan",
+    "component": "Revision adaptation worker",
+    "file": "services/ai-service/src/features/revision-adaptation/"
+  },
+  {
+    "service": "AI Service · Revision Adaptation",
+    "method": "GET",
+    "path": "/api/roadmaps/adaptations/me",
+    "controller": "revision-adaptation/routes.js",
+    "auth": "Internal service auth + user ID",
+    "summary": "List the current user's milestone adaptations.",
+    "area": "Roadmap / AI Revision Plan",
+    "component": "Revision adaptation data API",
+    "file": "services/ai-service/src/features/revision-adaptation/"
+  },
+  {
+    "service": "AI Service · Revision Adaptation",
+    "method": "PATCH",
+    "path": "/api/roadmaps/adaptations/{adaptationId}/checklist",
+    "controller": "revision-adaptation/routes.js",
+    "auth": "Internal service auth + user ID",
+    "summary": "Update a milestone adaptation checklist item.",
+    "area": "Roadmap / AI Revision Plan",
+    "component": "Revision checklist API",
+    "file": "services/ai-service/src/features/revision-adaptation/"
+  },
+  {
+    "service": "Code Execution Engine",
+    "method": "POST",
+    "path": "/api/execute",
+    "controller": "executeRoutes.js",
+    "auth": "Internal service auth",
+    "summary": "Execute submitted code using the selected language executor.",
+    "area": "Coding Workspace",
+    "component": "Code execution request handler",
+    "file": "services/code-execution-engine/src/controllers/executeController.js"
+  },
+  {
+    "service": "GitHub Verification Service",
+    "method": "POST",
+    "path": "/api/verify/start",
+    "controller": "verificationRoutes.js",
+    "auth": "Internal service auth",
+    "summary": "Start a repository verification session and generate questions.",
+    "area": "GitHub Assessment",
+    "component": "Verification session service",
+    "file": "services/github-verification-service/src/controllers/verificationController.js"
+  },
+  {
+    "service": "GitHub Verification Service",
+    "method": "GET",
+    "path": "/api/verify/by-request/{requestId}",
+    "controller": "verificationRoutes.js",
+    "auth": "Internal service auth",
+    "summary": "Fetch a verification session by request ID.",
+    "area": "GitHub Assessment",
+    "component": "Verification session lookup",
+    "file": "services/github-verification-service/src/controllers/verificationController.js"
+  },
+  {
+    "service": "GitHub Verification Service",
+    "method": "GET",
+    "path": "/api/verify/{sessionId}",
+    "controller": "verificationRoutes.js",
+    "auth": "Internal service auth",
+    "summary": "Fetch a verification session by session ID.",
+    "area": "GitHub Assessment",
+    "component": "Verification session lookup",
+    "file": "services/github-verification-service/src/controllers/verificationController.js"
+  },
+  {
+    "service": "GitHub Verification Service",
+    "method": "POST",
+    "path": "/api/verify/{sessionId}/submit",
+    "controller": "verificationRoutes.js",
+    "auth": "Internal service auth",
+    "summary": "Submit and evaluate answers for a verification session.",
+    "area": "GitHub Assessment",
+    "component": "Verification answer evaluator",
+    "file": "services/github-verification-service/src/controllers/verificationController.js"
   }
 ];
