@@ -28,3 +28,6 @@ aside{background:linear-gradient(180deg,#11152d 0%,#101b32 100%);border-right-co
 .mapping-area>b{font-size:11px;color:#ffb4dc}.mapping-component>b{font-size:10px;color:#9ee8ff;overflow-wrap:anywhere}
 @media(max-width:900px){.mapping-head{display:none}.mapping-row{grid-template-columns:1fr 1fr}.mapping-summary{align-items:flex-start;flex-direction:column}.mapping-legend{white-space:normal}}
 @media(max-width:650px){.mapping-row{grid-template-columns:1fr}.mapping-summary{padding:13px}}
+
+
+.response-meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}.response-meta span{font-size:11px;font-weight:700;color:#b9c8e8;background:rgba(95,125,190,.12);border:1px solid rgba(137,164,220,.2);padding:6px 9px;border-radius:7px}.response-meta .response-status{color:#7de0b5;background:rgba(37,170,116,.12);border-color:rgba(37,170,116,.25)}.response-note{font-size:12px;line-height:1.55;color:#8f9db9;margin:8px 2px 14px}
