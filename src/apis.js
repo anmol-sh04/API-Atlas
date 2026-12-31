@@ -2319,7 +2319,8 @@ export const apis = [
         "errorMessage": null
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/ai-service/src/features/mentor-content/routes.js"
   },
   {
     "service": "AI Service · Mentor Content",
@@ -2343,7 +2344,8 @@ export const apis = [
         "errorMessage": null
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/ai-service/src/features/mentor-content/routes.js"
   },
   {
     "service": "AI Service · Revision Adaptation",
@@ -2410,7 +2412,8 @@ export const apis = [
         }
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/ai-service/src/features/revision-adaptation/routes.js"
   },
   {
     "service": "AI Service · Revision Adaptation",
@@ -2431,7 +2434,8 @@ export const apis = [
         "data": []
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/ai-service/src/features/revision-adaptation/routes.js"
   },
   {
     "service": "AI Service · Revision Adaptation",
@@ -2456,7 +2460,8 @@ export const apis = [
         }
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/ai-service/src/features/revision-adaptation/routes.js"
   },
   {
     "service": "Code Execution Engine",
@@ -2484,7 +2489,8 @@ export const apis = [
         "outputTruncated": false
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/code-execution-engine/src/routes/executeRoutes.js"
   },
   {
     "service": "GitHub Verification Service",
@@ -2514,7 +2520,8 @@ export const apis = [
         "evaluation": {}
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/github-verification-service/src/routes/verificationRoutes.js"
   },
   {
     "service": "GitHub Verification Service",
@@ -2544,7 +2551,8 @@ export const apis = [
         "evaluation": {}
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/github-verification-service/src/routes/verificationRoutes.js"
   },
   {
     "service": "GitHub Verification Service",
@@ -2574,7 +2582,8 @@ export const apis = [
         "evaluation": {}
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/github-verification-service/src/routes/verificationRoutes.js"
   },
   {
     "service": "GitHub Verification Service",
@@ -2601,6 +2610,7 @@ export const apis = [
         "evaluation": {}
       },
       "note": "Response fields are taken from the backend controller/DTO; sample values are placeholders."
-    }
+    },
+    "sourcePath": "services/github-verification-service/src/routes/verificationRoutes.js"
   }
 ];
