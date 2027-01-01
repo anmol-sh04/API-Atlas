@@ -644,13 +644,13 @@ export default function App() {
                     <strong>{active.service}</strong>
                   </div>
                   <div className="meta-card">
-                    <small>CONTROLLER</small>
-                    <strong>
-                      {active.controller}
+                    <div className="meta-card-head">
+                      <small>CONTROLLER</small>
                       <span className={`stack-tag ${isNode ? 'node' : 'spring'}`}>
                         {isNode ? 'Node' : 'Spring'}
                       </span>
-                    </strong>
+                    </div>
+                    <strong>{active.controller}</strong>
                   </div>
                   <div className="meta-card">
                     <small>SCHEMA</small>
